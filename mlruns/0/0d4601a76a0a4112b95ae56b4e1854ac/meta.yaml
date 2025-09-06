@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/2185206/xgboost/mlruns/0/0d4601a76a0a4112b95ae56b4e1854ac/artifacts
+end_time: 1757142609650
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0d4601a76a0a4112b95ae56b4e1854ac
+run_name: inquisitive-flea-507
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757142570831
+status: 3
+tags: []
+user_id: '2185206'

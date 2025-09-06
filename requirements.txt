@@ -5,3 +5,6 @@ mlflow
 fastapi
 uvicorn
 joblib
+xgboost
+matplotlib
+seaborn

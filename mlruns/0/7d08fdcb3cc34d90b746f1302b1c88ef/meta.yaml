@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/2185206/xgboost/mlruns/0/7d08fdcb3cc34d90b746f1302b1c88ef/artifacts
+end_time: 1757143679907
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7d08fdcb3cc34d90b746f1302b1c88ef
+run_name: capricious-bug-889
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757143652843
+status: 3
+tags: []
+user_id: '2185206'

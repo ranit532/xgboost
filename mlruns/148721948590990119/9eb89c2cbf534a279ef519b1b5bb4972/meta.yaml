@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/2185206/xgboost/mlruns/148721948590990119/9eb89c2cbf534a279ef519b1b5bb4972/artifacts
+end_time: 1757144140938
+entry_point_name: ''
+experiment_id: '148721948590990119'
+lifecycle_stage: active
+run_id: 9eb89c2cbf534a279ef519b1b5bb4972
+run_name: traveling-fowl-973
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757144103039
+status: 3
+tags: []
+user_id: '2185206'

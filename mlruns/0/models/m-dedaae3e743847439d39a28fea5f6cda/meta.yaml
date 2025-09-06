@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/2185206/xgboost/mlruns/0/models/m-dedaae3e743847439d39a28fea5f6cda/artifacts
+creation_timestamp: 1757143655059
+experiment_id: '0'
+last_updated_timestamp: 1757143679863
+model_id: m-dedaae3e743847439d39a28fea5f6cda
+model_type: null
+name: xgboost-model
+source_run_id: 7d08fdcb3cc34d90b746f1302b1c88ef
+status: 2
+status_message: null
